@@ -1,5 +1,3 @@
-## 2.1 Java language rules
-
 ### 2.1.1 Don't ignore exceptions
 
 You must never do the following:
