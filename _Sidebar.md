@@ -1,4 +1,5 @@
 [Activity Lifecycle](https://github.com/bhaumik2712/Android-Guidelines/wiki/Activity-Lifecycle#lifecycle-callbacks)
+
 [Project structure](https://github.com/bhaumik2712/Android-Guidelines/wiki/Project-structure)
 
 **Coding Guidelines**
