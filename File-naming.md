@@ -13,7 +13,6 @@ Naming conventions for drawables:
 
 | Asset Type   | Prefix            |		Example              |
 |--------------| ------------------|-----------------------------|
-| Tool   bar   | `ab_`             | `ab_stacked.9.png`          |
 | Button       | `btn_`	           | `btn_send_pressed.9.png`    |
 | Dialog       | `dialog_`         | `dialog_top.9.png`          |
 | Divider      | `divider_`        | `divider_horizontal.9.png`  |
