@@ -7,4 +7,5 @@
 * [Java style rules](https://github.com/bhaumik2712/Android-Guidelines/wiki/Java-style-rules)
 * [XML style rules](https://github.com/bhaumik2712/Android-Guidelines/wiki/XML-style-rules)
 
+
 * [Android Studio Imp Plugins](https://github.com/bhaumik2712/Android-Guidelines/wiki/Android-Studio-Imp-Plugins)
