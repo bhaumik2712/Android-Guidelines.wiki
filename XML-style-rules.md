@@ -5,7 +5,7 @@ When an XML element doesn't have any contents, you __must__ use self closing tag
 This is good:
 
 ```xml
-<TextView
+<android.support.v7.widget.AppCompatTextView
 	android:id="@+id/text_view_profile"
 	android:layout_width="wrap_content"
 	android:layout_height="wrap_content" />
@@ -15,11 +15,11 @@ This is __bad__ :
 
 ```xml
 <!-- Don\'t do this! -->
-<TextView
+<android.support.v7.widget.AppCompatTextView
     android:id="@+id/text_view_profile"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content" >
-</TextView>
+</android.support.v7.widget.AppCompatTextView>
 ```
 
 
