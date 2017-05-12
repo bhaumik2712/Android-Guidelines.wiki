@@ -1,12 +1,14 @@
 ## Some must have android studio plugins to speedup the development
 ### How to install plugins?
 1. Go to Settings
-2. Click on **Browse repositories...*** button 
+2. Click on **Browse repositories...** button 
 3. Search plugin 
 4. Click install button on right
 5. Restart Studio
 
-### ADB Idea ###
+## Plugin List
+
+### 1. ADB Idea ###
 Adds the following ADB commands to Android Studio and Intellij: 
 * ADB Uninstall App
 * ADB Kill App
@@ -18,3 +20,26 @@ Adds the following ADB commands to Android Studio and Intellij:
 There are two basic ways to invoke a command:
 * Through the Tools->Android->ADB Idea menu
 * By searching for "ADB" in "Find Actions" (osx: cmd+shift+a, windows/linux: ctrl+shift+a)
+
+### 2. ButterKnife Zelenzy
+Plugin for generating ButterKnife injections from selected layout XMLs in activities/fragments/adapters.
+
+### 3. Android DPI Calculator
+An Android DPI calculator for all developers and designers.  Allows you to calculate different sizes in all available default densities on Android platform, i.e.: xxxhdpi, xxhdpi, xhdpi, hdpi, mdpi, ldpi and tvdpi.
+
+### 4. Material Design Icon Generator
+Android Studio & IntelliJ Plugin for Material Design Icon. This plugin help you to set material design icon in your app resources.
+
+### 5. Exynap - Effortless Android Development
+Exynap is an Android Studio plugin which helps you find and implement the code you require in an instant.  @OSX users: If you encounter a plugin crash after installation, please take a look at this troubleshooting article: Android Studio does probably not use Java 1.7+ as runtime.  
+
+**Reasons to use Exynap**
+* Just type whatever you are looking for: You only have to formulate a command, pick a suggestion from the list and press Enter.
+* Remembering tons of shortcuts or Live Template abbreviations is in the past. There is only one shortcut you need (Ctrl + Shift + D). Nothing else.
+* Ready to use within minutes: Just download the plugin from the plugin repository and begin using it, there is no sign up procedure involved.
+* Privacy guaranteed: A “Data Privacy Monitor” shows you all the data that has been submitted to our servers since you launched Android Studio. Exynap will never send your implementation details, code or project related material to us.
+
+### 6. Fabric
+
+### 7. LifeCycle Sorter
+Sorts the lifecycle methods of an Activity or a Fragment in the order that they are called in your application.
