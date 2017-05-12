@@ -43,3 +43,18 @@ Exynap is an Android Studio plugin which helps you find and implement the code y
 
 ### 7. LifeCycle Sorter
 Sorts the lifecycle methods of an Activity or a Fragment in the order that they are called in your application.
+
+### 8. Android Parcelable Code Generator
+Plugin which generates Android Parcelable boilerplate code for you
+
+### 9. Android Code Generator
+Android Code Generator Author Author of this plugin is Tomasz Morcinek. Public github profile: https://github.com/tmorcinek. Repository Project on github android-codegenerator-plugin-intellij Description Plugin parses xml file, and retrieves data about all the views that contain android:id attribute. Plugin collects information about view's type and id. Based on that, plugin generates fields, assignment, imports and methods. Full project description on github's information page. Features
+
+There are several very useful features some of them are:
+* generating Activity Class code from layout
+* generating Fragment Class code from layout
+* generating Adapter Class code from item layout
+* generating Menu code from menu xml
+* creating files from code
+* preview screen with generated code that can be modified before creation of file
+* detection of project package
