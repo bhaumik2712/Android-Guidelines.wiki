@@ -58,3 +58,14 @@ There are several very useful features some of them are:
 * creating files from code
 * preview screen with generated code that can be modified before creation of file
 * detection of project package
+
+### 10. JavaDoc
+Plugin that generates java docs on java class elements, like field, method, etc.
+
+### 11. .ignore
+.ignore is a plugin for .gitignore (GIT),\
+
+### 12. FindBug-IDEA
+provides static byte code analysis to look for bugs in Java code from within IntelliJ IDEA. FindBugs is a defect detection tool for Java that uses static analysis to look for more than 200 bug patterns, such as null pointer dereferences, infinite recursive loops, bad uses of the Java libraries and deadlocks. FindBugs can identify hundreds of serious defects in large applications (typically about 1 defect per 1000-2000 lines of non-commenting source statements). The name FindBugs™ and the FindBugs logo are trademarked by The University of Maryland. As of July, 2008, FindBugs has been downloaded more than 700,000 times. FindBugs-IDEA uses FindBugs™ under the hood. For more information see http://findbugs.sourceforge.net/.
+
+
