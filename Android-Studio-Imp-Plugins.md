@@ -6,7 +6,7 @@
 4. Click install button on right
 5. Restart Studio
 
-## Plugin List
+## Plugins
 
 ### 1. ADB Idea ###
 Adds the following ADB commands to Android Studio and Intellij: 
