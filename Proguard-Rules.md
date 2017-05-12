@@ -1,0 +1,1 @@
+# Common proguard rules
