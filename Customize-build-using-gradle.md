@@ -16,7 +16,7 @@ buildTypes {
         }
 }
 ```
-> Note : Sync your project after adding above lines in build.gradle file. After syncing complete, you can access all these values anywhere in java file.
+> Note : Sync your project after adding above lines in app level build.gradle file. After syncing complete, you can access all these values anywhere in java file.
 
 ### JAVA File Access Example
 ```java
