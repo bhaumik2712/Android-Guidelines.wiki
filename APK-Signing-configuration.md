@@ -1,6 +1,4 @@
-# APK Signing configuration
-
-### Steps
+# Follow below steps
 1. Create a file named keystore.properties in the root directory of your project. This file should contain your signing information, as follows:
 
     ```gradle
