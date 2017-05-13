@@ -6,7 +6,7 @@ This is good:
 
 ```xml
 <android.support.v7.widget.AppCompatTextView
-	android:id="@+id/text_view_profile"
+	android:id="@+id/tv_profile"
 	android:layout_width="wrap_content"
 	android:layout_height="wrap_content" />
 ```
@@ -16,7 +16,7 @@ This is __bad__ :
 ```xml
 <!-- Don\'t do this! -->
 <android.support.v7.widget.AppCompatTextView
-    android:id="@+id/text_view_profile"
+    android:id="@+id/tv_profile"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content" >
 </android.support.v7.widget.AppCompatTextView>
@@ -44,7 +44,7 @@ Image view example:
 
 ```xml
 <ImageView
-    android:id="@+id/image_profile"
+    android:id="@+id/iv_profile"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content" />
 ```
