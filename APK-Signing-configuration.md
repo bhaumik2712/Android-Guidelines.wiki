@@ -1,4 +1,6 @@
-# Follow below steps
+# Steps to create signed apk
+**Note : this is one time setup for your project. After following below steps, whenever you wants to generate signed apk, you just want to follow step #5 only.**
+
 1. Create a file named keystore.properties in the root directory of your project. This file should contain your signing information, as follows:
 
     ```gradle
